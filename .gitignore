@@ -1,0 +1,10 @@
+*.img
+*.vfat
+*.ext2
+*.ext4
+*.tar
+*.gz
+.config
+.config.old
+build.log
+output/
